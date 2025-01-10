@@ -32,8 +32,16 @@ Das aTeVaL-Board besitzt bereits einige zusätzliche Hardware, um die ersten Tes
 
 eHaJo bietet signierte Treiber für Windows an. Das Board ist also mit allen modernen Windows-Versionen kompatibel.
 
-Eine Anleitung zur Installation des Programmiergeräts gibt es hier: [Installation von libUSB für den mkII-Clone](artikel:libusb-mkiiclone)
+Der Treiber kann hier heruntergeladen werden: [Signierter Treiber mkII](https://github.com/ehajo/Dokuwiki/blob/062531365343ebd0432d552b877b04a877f9cb80/aTeVaL/ehajo_avrisp_mkii.zip)
 
-## Weitere Informationen
+Der Treiber basiert auf dem libUSB-Projekt, alle Infos dazu findest du hier: [Link zum libusb-win32 Projekt](http://sourceforge.net/p/libusb-win32/wiki/Home/)
 
-Weitere nützliche Informationen und Democode findet man [hier im Artikel über das aTeVaL-Board](artikel:ateval).
+## Pinout
+
+Die Pinouts des 40-poligen Wannensteckers passend zu den Sockeln findest du hier:
+
+![Pinout Attiny13](https://github.com/ehajo/Dokuwiki/blob/300b4761eaf12767df95ebbabb246aa9ba141488/aTeVaL/attiny13_40pinout.png)
+![Pinout Attiny2313](https://github.com/ehajo/Dokuwiki/blob/300b4761eaf12767df95ebbabb246aa9ba141488/aTeVaL/attiny2313_40pinout.png)
+![Pinout Atmega8](https://github.com/ehajo/Dokuwiki/blob/300b4761eaf12767df95ebbabb246aa9ba141488/aTeVaL/atmega8_40pinout.png)
+![Pinout Atmega16](https://github.com/ehajo/Dokuwiki/blob/300b4761eaf12767df95ebbabb246aa9ba141488/aTeVaL/atmega16_40pinout.png)
+
