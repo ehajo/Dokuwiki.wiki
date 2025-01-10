@@ -45,3 +45,20 @@ Die Pinouts des 40-poligen Wannensteckers passend zu den Sockeln findest du hier
 ![Pinout Atmega8](https://github.com/ehajo/Dokuwiki/blob/300b4761eaf12767df95ebbabb246aa9ba141488/aTeVaL/atmega8_40pinout.png)
 ![Pinout Atmega16](https://github.com/ehajo/Dokuwiki/blob/300b4761eaf12767df95ebbabb246aa9ba141488/aTeVaL/atmega16_40pinout.png)
 
+## Lötjumper
+
+![Bild Lötjumper](https://github.com/ehajo/Dokuwiki/blob/0bfc0cc7bfa1fa35514e481b01900ba9b78dd05d/aTeVaL/ateval-2_0-solderjumper.jpg)
+
+### LEDs
+Mit diesen Lötjumpern können die Leuchtdioden LED1, LED2 und LED3 an die Mikrocontroller angeschlossen werden. Für die ersten Versuche ist es sehr empfehlenswert, diese Lötjumper zu verbinden, eine aufleuchtende LED als Debug-Ausgabe kann oft sehr hilfreich sein.
+
+### Bootloader
+Dieser Lötjumper verbindet CTS der seriellen Schnittstelle über einen Kondensator mit dem Reset der Ziel-Controller.
+
+Dadurch kann zB Arduino vor dem Programmieren einen Reset auslösen und den Chip in den Bootloader schicken.
+
+### SPKR
+Mit diesem Lötjumper kann der Lautsprecher angeschlossen werden.
+
+### I2C-Pullups
+Mit diesem Lötjumper werden die zwei 10k Pullups der I²C-Leitungen (SDA, SCL) mit VCC verbunden.
