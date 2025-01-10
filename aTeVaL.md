@@ -32,7 +32,7 @@ Das aTeVaL-Board besitzt bereits einige zusätzliche Hardware, um die ersten Tes
 
 eHaJo bietet signierte Treiber für Windows an. Das Board ist also mit allen modernen Windows-Versionen kompatibel.
 
-Der Treiber kann hier heruntergeladen werden: [Signierter Treiber mkII](https://github.com/ehajo/Dokuwiki/blob/062531365343ebd0432d552b877b04a877f9cb80/aTeVaL/ehajo_avrisp_mkii.zip)
+Die Treiber können hier heruntergeladen werden: [Signierter Treiber mkII](https://github.com/ehajo/Dokuwiki/blob/062531365343ebd0432d552b877b04a877f9cb80/aTeVaL/ehajo_avrisp_mkii.zip) [Signierter Treiber USB2Seriell](https://github.com/ehajo/Dokuwiki/blob/548559da50fb35324d53b3075ac6d0cd1c3ef763/aTeVaL/ehajo_usb2serial.zip)
 
 Der Treiber basiert auf dem libUSB-Projekt, alle Infos dazu findest du hier: [Link zum libusb-win32 Projekt](http://sourceforge.net/p/libusb-win32/wiki/Home/)
 
