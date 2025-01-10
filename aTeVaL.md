@@ -62,3 +62,7 @@ Mit diesem Lötjumper kann der Lautsprecher angeschlossen werden.
 
 ### I2C-Pullups
 Mit diesem Lötjumper werden die zwei 10k Pullups der I²C-Leitungen (SDA, SCL) mit VCC verbunden.
+
+## Firmware
+
+Die aktuelle Firmware ist v1.07 und kann hier heruntergeladen werden: [Link zur Firmware 1.07](https://github.com/ehajo/Dokuwiki/blob/dcadcb9d2d92b2c76d431f6e24c0899f60ace76a/aTeVaL/avrisp-mkii_v1-07.hex)
