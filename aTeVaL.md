@@ -1,4 +1,4 @@
-# 200.018 aTeVaL-Board
+# aTeVaL-Board
 
 ## Schaltplan
 
